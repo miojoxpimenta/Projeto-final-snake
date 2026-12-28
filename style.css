@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body{
+    background-color: #1e1e2e;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    gap: 15px;
+}
+.placar {
+    display: flex;
+    gap: 30px;
+    font-size: 1.2rem;
+}
+canvas {
+    background-color: #11111b;
+    border: 3px solid #a6e3a1;
+    border-radius: 6px;
+    box-shadow: 0 0 15px rgb(166, 227, 161, 0.2 );
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    background-color: #a6e3a1;
+    color: #11111b;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #94e2d5;
+
+}
+.instrucoes {
+    font-size: 0.9rem;
+    color: #bac2de;
+}
